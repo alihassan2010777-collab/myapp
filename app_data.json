@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "role": "mason",
+      "name": "Aslam",
+      "phone": "7012438335",
+      "whatsapp": "7012438335",
+      "password": "Aslamniyas#1",
+      "location": "Malappuram"
+    },
+    {
+      "id": 2,
+      "role": "owner",
+      "name": "Aslam",
+      "phone": "6235579401",
+      "whatsapp": "6235579401",
+      "password": "Niyasaslam#1",
+      "location": "Malappuram"
+    },
+    {
+      "id": 3,
+      "role": "worker",
+      "name": "Aslam",
+      "phone": "9544236401",
+      "whatsapp": "9544236401",
+      "password": "12345678",
+      "location": "Malappuram"
+    },
+    {
+      "id": 4,
+      "role": "owner",
+      "name": "sidhrathul",
+      "phone": "7012485555",
+      "whatsapp": "7012485555",
+      "password": "1458845622",
+      "location": "Malappuram"
+    },
+    {
+      "id": 5,
+      "role": "worker",
+      "name": "Aslam",
+      "phone": "9544236407",
+      "whatsapp": "9544236407",
+      "password": "12345678",
+      "location": "Malappuram"
+    }
+  ],
+  "mason_details": [
+    {
+      "user_id": 1,
+      "age": 21,
+      "specialization": "Painting",
+      "experience_years": 2,
+      "rating": 5,
+      "review_count": 1,
+      "team_size": 2
+    }
+  ],
+  "worker_details": [
+    {
+      "user_id": 3,
+      "experience_years": 2,
+      "rating": 5,
+      "review_count": 1,
+      "assigned_mason_id": 1
+    },
+    {
+      "user_id": 5,
+      "experience_years": 2,
+      "rating": 0,
+      "review_count": 0,
+      "assigned_mason_id": 1
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "owner_id": 2,
+      "mason_id": 1,
+      "category": "Painting",
+      "status": "pending",
+      "created_at": "2026-04-09T05:51:26.167Z"
+    },
+    {
+      "id": 2,
+      "owner_id": 2,
+      "mason_id": 1,
+      "category": "Painting",
+      "status": "completed",
+      "created_at": "2026-04-09T05:51:29.720Z"
+    }
+  ],
+  "updates": [
+    {
+      "id": 1,
+      "project_id": 2,
+      "description": "finish",
+      "image_url": "/uploads/1775720328627-29d0a3aa-66ff-4c59-843d-fb8fb0f0b387.jpg",
+      "created_at": "2026-04-09T07:38:48.633Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "from_id": 1,
+      "to_id": 3,
+      "project_id": null,
+      "rating": 5,
+      "comment": "good work",
+      "created_at": "2026-04-09T07:34:23.146Z"
+    },
+    {
+      "id": 2,
+      "from_id": 2,
+      "to_id": 1,
+      "project_id": 2,
+      "rating": 5,
+      "comment": "good",
+      "created_at": "2026-04-09T07:37:50.196Z"
+    }
+  ]
+}
